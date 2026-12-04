@@ -5,7 +5,6 @@
     <option name="linkedExternalProjectsSettings">
       <GradleProjectSettings>
         <option name="externalProjectPath" value="$PROJECT_DIR$/bloque-2/crud-pokemon" />
-        <option name="gradleJvm" value="#USE_PROJECT_JDK" />
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$/bloque-2/crud-pokemon" />

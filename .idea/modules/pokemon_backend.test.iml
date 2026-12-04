@@ -6,7 +6,7 @@
     <content url="file://$MODULE_DIR$/../../bloque-2/crud-pokemon/src/test">
       <sourceFolder url="file://$MODULE_DIR$/../../bloque-2/crud-pokemon/src/test/java" isTestSource="true" />
     </content>
-    <orderEntry type="inheritedJdk" />
+    <orderEntry type="jdk" jdkName="23" jdkType="JavaSDK" />
     <orderEntry type="sourceFolder" forTests="false" />
     <orderEntry type="module" module-name="pokemon_backend.main" />
     <orderEntry type="library" name="Gradle: org.springframework.boot:spring-boot-starter-webmvc:4.2.0" level="project" />
