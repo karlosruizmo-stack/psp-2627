@@ -25,7 +25,7 @@
       <sourceFolder url="file://$MODULE_DIR$/bloque-1/tema-1/ejemplos/11-distribuido-archivo" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/bloque-1/tema-1/ejemplos/12-distribuido-json" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/bloque-1/tema-1/ejemplos/0-abstract" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/bloque-2/crud-pokemon" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/bloque-2/crud-pokemon" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
