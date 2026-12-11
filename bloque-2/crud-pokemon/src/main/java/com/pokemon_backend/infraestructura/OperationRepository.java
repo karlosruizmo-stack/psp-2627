@@ -16,7 +16,7 @@ public class OperationRepository {
         this.jdbcTemplate = jdbcTemplate;
     }
 
-    // Crea la tabla automáticamente al arrancar si no existe
+
     @PostConstruct
     public void init() {
         jdbcTemplate.execute("""

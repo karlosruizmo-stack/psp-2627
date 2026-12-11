@@ -1,3 +1,5 @@
+package com.pokemon_backend;
+
 public class Pokemon {
     private int id;
     private String name;
